@@ -1,0 +1,379 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+
+<meta name="Keywords" content="West Texas A&M University Virtual Math Lab" />
+<meta name="Description" content="WTAMU Math Tutorials and Help" /> 
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<link rel="stylesheet" href="style.css">
+<title>New England University- Discrete Mathematics- Permutations</title>
+
+
+
+</head>
+<body>
+
+<header>
+  <img src="images/oldHeader.png" alt="The Math Lab header" /></a><br />
+</header>
+
+<div class="listContain">
+    <ul>
+          <li><a href="http://www.wtamu.edu/academic/anns/mps/math/mathlab/">VML</a></li>
+          <li><a href="http://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/index.htm">COLLEGE ALGEBRA</a></li>
+          <li><a href="http://www.wtamu.edu/academic/anns/mps/math/mathlab/int_algebra/index.htm">INTERMEDIATE ALGEBRA</a></li>
+          <li><a href="http://www.wtamu.edu/academic/anns/mps/math/mathlab/beg_algebra/">BEGINNING ALGEBRA</a></li>
+          <li><a href="http://www.wtamu.edu/academic/anns/mps/math/mathlab/gre/index.htm">GRE MATH</a></li>
+          <li><a href="http://www.wtamu.edu/academic/anns/mps/math/mathlab/thea/index.htm">THEA/ACCUPLACER</a></li>
+    </ul>
+</div>
+
+<h1>Discrete Mathematics</h1>
+<h1>Permutations</h1>
+
+<hr width="100%">
+<h2>What is a Permutation?</h2>
+<hr width="100%">
+<p>A permutation is an arrangement of objects in a specific order. 
+Unlike combinations, the order of selection matters in permutations.</p>
+
+<p>For example, arranging the letters A, B, C gives different 
+permutations depending on their order: ABC, ACB, BAC, BCA, CAB, 
+CBA - a total of 6 arrangements.</p>
+
+<p>Permutations are used when the sequence or arrangement of 
+items is important.</p>
+
+<hr width="100%">
+<h2>The Permutation Formula</h2>
+<hr width="100%">
+
+<p>The number of ways to arrange r
+ objects chosen from n 
+ distinct objects is given by:</p>
+ 
+ <div style="text-align: center;">
+   <img src="images/permutation.png" alt="formula" /></a><br/>
+ </div>
+ 
+ <p>Where is:</p>
+ <ul>
+  <li>n=total number of distinct objects</li>
+  <li>r=number of objects selected and arranged</li>
+  <li>n!=n factorial=n*(n-1)*(n-2)*...*1</li>
+</ul>
+<p>Special case: When all n objects are arranged (r=n):</p>
+ 
+ <div style="text-align: center;">
+   <img src="images/specialCase.png" alt="formula" /></a><br/>
+ </div>
+ 
+<hr width="100%">
+  <h2>Factorial Notation</h2>
+<hr width="100%">
+
+<p>The factorial of a non-negative integer n, written n!, 
+is the product of all positive integers from 1 to n .</p>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th>Expression</th>
+      <th>Expansion</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0!</td>
+      <td>Defined as 1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>1!</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+	<tr>
+      <td>2!</td>
+      <td>2*1</td>
+      <td>2</td>
+    </tr>
+	<tr>
+      <td>3!</td>
+      <td>3*2*1</td>
+      <td>6</td>
+    </tr>
+	<tr>
+      <td>4!</td>
+      <td>4*3*2*1</td>
+      <td>24</td>
+    </tr>
+	<tr>
+      <td>5!</td>
+      <td>5*4*3*2*1</td>
+      <td>120</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr width="100%">
+  <h2>Worked Examples</h2>
+<hr width="100%">
+
+<h3>Example 1: Arranging All Items</h3>
+<p>How many ways can 4 books be arranged on a shelf?</p>
+<p>Here n=4 and r=4:</p>
+
+ <div style="text-align: center;">
+   <img src="images/arrange.png" alt="formula" /></a><br/>
+ </div>
+
+
+
+<h3>Example 2: Selecting and Arranging a Subset</h3>
+<p>How many ways can 3 students be chosen from a group of 7 and seated in a row?</p>
+<p>Here n=7 and r=3:</p>
+
+ <div style="text-align: center;">
+   <img src="images/subset.png" alt="formula" /></a><br/>
+ </div>
+
+
+
+<h3>Example 3: Arranging Letters</h3>
+<p>How many different 2-letter arrangements can be made from the letters in the word <b>MATH?</b></p>
+<p>Here n=4 and r=2:</p>
+
+ <div style="text-align: center;">
+   <img src="images/subset.png" alt="formula" /></a><br/>
+ </div>
+
+
+
+<hr width="100%">
+  <h2>Common Permutation Notation</h2>
+<hr width="100%">
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th>Notation</th>
+      <th>Meaning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>P(n,r)</td>
+      <td>Permutations of n objects taken r
+ at a time</td>
+    </tr>
+	<tr>
+      <td><sup>n</sup>P<sub>r</sub></td>
+      <td>Alternate notation for P(n,r)</td>
+    </tr>
+	<tr>
+      <td>n!</td>
+      <td>n factorial: product of all integers from 1 to n</td>
+    </tr>
+	<tr>
+      <td>0!</td>
+      <td>Equals 1 by definition</td>
+    </tr>
+		<tr>
+      <td>P(n,n)</td>
+      <td>Number of ways to arrange all n 
+ objects=n! </td>
+    </tr>
+  </tbody>
+</table>
+
+<hr width="100%">
+  <h2>Permutations vs. Combinations</h2>
+<hr width="100%">
+
+<p>How many ways can 3 students be chosen from a group of 7 and seated in a row?</p>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Permutation</th>
+      <th>Combination</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Order matters?</td>
+      <td>Yes</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Formula</td>
+      <td><img src="images/formula.png" alt="formula" /></td>
+      <td><img src="images/formula1.png" alt="formula" /></td>
+    </tr>
+	<tr>
+      <td>Example</td>
+      <td>Arranging runners in 1st, 2nd, 3rd place</td>
+      <td>Choosing 3 toppings for a pizza</td>
+    </tr>
+	<tr>
+      <td>P(4,2) vs <br>C(4,2)</td>
+      <td>12</td>
+      <td>6</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr width="100%">
+  <h2>Visualizing Permutations and Combinations</h2>
+<hr width="100%">
+
+<p>These diagrams show the same three letters - A, B, 
+and C - being handled two different ways. Notice how 
+order changes the outcome for permutations, but not 
+for combinations.</p>
+
+
+ <div style="text-align: center; display: inline;">
+   <img src="images/illustration1.png" alt="formula" style="width: 300px;"><br/>
+   <img src="images/illustration2.png" alt="formula" style="width: 300px;"><br/>
+ </div>
+ 
+ <hr width="100%">
+  <h2>Permutations & Combinations Calculator</h2>
+<hr width="100%">
+
+<p>Enter a value for n (total number of items) and r 
+(number of items chosen). The permutation 
+ and combination results update automatically 
+ as you type.</p>
+ 
+ <div class="calc-box">
+        <div class="calc-inputs">
+            <div class="calc-field">
+                <label for="calc-n">n (total items)</label>
+                <input type="number" id="calc-n" min="0" step="1" placeholder="e.g. 7" inputmode="numeric">
+            </div>
+            <div class="calc-field">
+                <label for="calc-r">r (items chosen)</label>
+                <input type="number" id="calc-r" min="0" step="1" placeholder="e.g. 3" inputmode="numeric">
+            </div>
+            <button type="button" id="calc-reset">Reset</button>
+        </div>
+
+        <div class="calc-results">
+            <div class="calc-result">
+                <span class="calc-label">Permutations P(n, r)</span>
+                <span class="calc-value" id="calc-p-value">-</span>
+                <span class="calc-sub" id="calc-p-formula">P(n, r) = n! / (n ? r)!</span>
+            </div>
+            <div class="calc-result">
+                <span class="calc-label">Combinations C(n, r)</span>
+                <span class="calc-value" id="calc-c-value">-</span>
+                <span class="calc-sub" id="calc-c-formula">C(n, r) = n! / (r!(n ? r)!)</span>
+            </div>
+        </div>
+
+        <p class="calc-error" id="calc-error"></p>
+    </div>
+	
+<hr width="100%">
+  <h2>Practice Problems</h2>
+<hr width="100%">
+
+<div class="problem">
+        <strong>Problem 1:</strong><br>
+        How many ways can 5 people be arranged in a line?
+        
+        
+        <details>
+          <summary>Show Answer</summary>
+          <p>P(5,5) = 5! = 120 ways.</p>
+        </details>
+      
+    </div>
+
+    <div class="problem">
+        <strong>Problem 2:</strong><br>
+        Find P(6, 2).
+        
+        <details>
+          <summary>Show Answer</summary>
+          <img src="images/two.png" alt="formula" />
+        </details>
+        
+       
+    </div>
+
+    <div class="problem">
+        <strong>Problem 3:</strong><br>
+        How many 3-letter arrangements can be formed from the letters A, B, C, D, E (no repetition)?
+        
+         <details>
+          <summary>Show Answer</summary>
+           <img src="images/three.png" alt="formula" />
+        </details>
+        
+    </div>
+
+    <div class="problem">
+        <strong>Problem 4:</strong><br>
+        In how many ways can a president, vice president, and treasurer be elected from a club of 10 members?
+        
+         <details>
+          <summary>Show Answer</summary>
+           <img src="images/fower.png" alt="formula" />
+        </details>
+        
+    </div>
+
+    <div class="problem">
+        <strong>Problem 5:</strong><br>
+        How many distinct arrangements are there of the words in the phrase <strong>Lights Camera Action</strong>?
+        
+          <details>
+          <summary>Show Answer</summary>
+          <p>  P(3,3) = 3! = 6 arrangements: Lights Camera Action , Lights Action Camera , Action Lights Camera, Action Camera Lights, Camera Action Lights, Camera Lights Action.</p>
+        </details>
+        
+        
+    </div>
+	
+<hr width="100%">
+  <h2>Challenge Problems</h2>
+<hr width="100%">
+	
+	
+	  <ol>
+        <li>
+            A race has 8 runners. How many ways can gold, silver, and bronze medals be awarded?
+        </li>
+
+        <li>
+            How many 4-digit PINs can be formed from the digits 1-9 if no digit is repeated?
+        </li>
+
+        <li>
+            Evaluate: P(8,3)/P(4,2)
+        </li>
+
+        <li>
+            Is P(n,0) = 1 for all n >- 0? Explain using the formula.
+        </li>
+
+        <li>
+            A bookshelf holds 6 different books. How many ways can all 6 be arranged if a specific book must always be placed first?
+        </li>
+    </ol>
+
+<footer>
+    <p>Discrete Mathematics . Permutations and Counting Practice</p>
+</footer>
+
+
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+.style1 {
+	font-size: large;
+	color: #FF0000;
+}
+.style2 {font-size: small}
+
+body{
+}
+
+
+
+font{ 
+    font-family: Arial,Verdana,Helvetica,sans-serif;  
+}
+
+p{ 
+    font-family: Arial,Verdana,Helvetica,sans-serif; 
+}
+
+li{ 
+    font-family: Arial,Verdana,Helvetica,sans-serif; 
+}
+
+td{ 
+    font-family: Arial,Verdana,Helvetica,sans-serif; 
+}
+
+a{ 
+    font-family: Arial,Verdana,Helvetica,sans-serif; 
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.listContain{
+     display: flex;
+	 justify-content: center;
+}
+
+h1{
+      display: flex;
+	 justify-content: center;
+
+}
+
+thead{
+     background: #0026d1;
+}
